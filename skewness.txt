@@ -1,0 +1,21 @@
+Skewness-
+It tells that how far a distribution is from Symmetric.
+3 types of distribution:
+1. Symmetric- Deviation will be same on both sides
+2. Right skewed-If the deviation is more on the left side then it is Right skewed
+3. Left skewed-If the deviation is more on right side then it is Left skewed
+
+
+Skewness = (1 / n) * Σ((x_i - x̄)³) / s³
+
+
+Zero (Normal)	          0	Symmetrical bell curve	                                    Mean ≈ Median
+Positive (Right-Skewed)	> 0	Long tail stretches to the right (a few very high outliers)	Mean > Median
+Negative (Left-Skewed)	< 0	Long tail stretches to the left (a few very low outliers)	Mean < Median
+
+
+using scipy:
+import scipy.stats as stats
+stats.skew(data)
+
+
