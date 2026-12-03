@@ -1,0 +1,5 @@
+The Central Limit Theorem (CLT) states that if you take many random samples from any population—no 
+matter how skewed or weird its shape is—the averages (means) of those samples will form a Gaussian 
+(normal) bell curve, as long as the sample size is large enough (usually n ≥ 30).
+
+It is used to estimate the mean of population based on the sample.
