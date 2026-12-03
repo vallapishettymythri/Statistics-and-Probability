@@ -1,0 +1,11 @@
+The Gaussian cumulative distribution function (CDF) gives the probability that a normally 
+distributed random variable X is less than or equal to a value x: \(F(x) = P(X \le x)\).
+
+F(x) = 0.5 * (1 + erf((x - μ) / (σ * √2)))
+
+erf=Error function
+• Far left: Nearly 0% chance (almost nothing is this low).
+• Exact middle (the average): 50% chance (half of all results fall below the average).
+• Far right: Nearly 100% chance (almost everything falls below this high mark).
+
+The CDF is usually between 0 & 1, can be converted into a percentage.
