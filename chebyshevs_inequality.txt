@@ -1,0 +1,10 @@
+Chebyshev's inequality states that for any dataset or probability distribution—no matter how skewed 
+or weird its shape—at least 1-1/k**2 of the data must fall within k standard deviations of the mean.
+
+P(|X - μ| < kσ) >= 1 - (1 / k^2)
+
+1. Universal: It works for every type of distribution (skewed, flat, bimodal, or Gaussian), 
+as long as the mean and standard deviation exist.
+
+2. Guaranteed Minimum: Given a distance k (in standard deviations from the mean), it tells you the 
+minimum percentage of data guaranteed to fall inside that range.
