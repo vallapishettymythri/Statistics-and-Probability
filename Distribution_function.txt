@@ -1,0 +1,17 @@
+Distribution Function-
+It will map the sample space to the real value and real value with probability
+
+Discrete probability distribution:
+Bernaulis 
+Binomial
+Poisson
+Hypergeometric
+Uniform Distribution
+
+Continuous probability distribution:
+Guassian
+Uniform
+Log Normal
+Power Law
+parento
+weibull distribution
