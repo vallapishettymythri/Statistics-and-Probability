@@ -1,0 +1,17 @@
+How peaked the distribution is from guassian distribution.
+Two types of kurtosis-
+1.Normal kurtosis-the normal kurtosis can be of 3, greater than 3 or less than 3
+3                   normal
+greater than 3      positive
+less than 3         negative
+
+2. Fishers(excess) kurtosis-
+where normal kurtosis-3
+
+0                   normal
+greater than 0      positive
+less than 0         negative
+
+syntax-
+import scipy.stats as stats
+stats.kurtosis(data)
