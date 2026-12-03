@@ -1,0 +1,12 @@
+A Q-Q plot (Quantile-Quantile plot) is a visual chart used to check if your dataset follows a specific theoretical 
+distribution—most commonly a Gaussian (normal) distribution.
+
+• Points fall straight along the 45° red diagonal line: Your data is Gaussian (normal).
+• Points curve into a "U" or inverted "U" shape: Your data is skewed (right-skewed curves upward at 
+both ends; left-skewed curves downward).
+• Points bend away into an "S" shape at the ends: Your data has heavy or light tails 
+(outliers / kurtosis).
+
+syntax
+import scipy.stats as stats
+stats.probplot(data,dist="norm",plot=plt)
