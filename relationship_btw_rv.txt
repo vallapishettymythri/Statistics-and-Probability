@@ -1,0 +1,58 @@
+Relationship between random variables:
+Let x & y are two continous random variables.
+x->heights of a students in class(cm)
+y->heights of a students in class(kg)
+
+We have a three measures in statistics to quantify this Relationship.
+1. Covariance
+2. Pearson co-efficient of correlation
+3. Spearman rank correlation
+
+1. Covariance-
+-It is finding Relationship between x and y based on how x and y are moving.
+-It has a relationship with the variance.
+cov(x,y)>0 - positive relationship. 
+One variable increases or decreases other variable too.
+
+cov(x,y)<0- negative relationship
+one increasing where as other is decreasing
+
+cov(x,y)=0- no relationship
+one increases and another is constant.
+
+The main drawback is by seeing the numbers cant interpret whether the relationship is strong or weak.
+Covariance doesnt work good if the relationship is not a linear.
+
+2. Pearson co-efficient of correlation:
+-It is represented by rho(density function).
+-rho value always lies between -1 to 1
+rho>0--positive relationship
+rho<0--negative relationship
+rho=0--no relationship
+
+If spread(sd) is more he PCC values is less. 
+If the relationship is non linear the pcc works worst. (Which gives zero. )
+To solve this we have Spearman rank correlation.
+
+3. Spearman rank correlation:
+-This will work very good even throught the relationship is non linear.
+Strictly monotonically increasing graph-
+Forall xi-->xi+1>xi
+Forall yi-->yi+1>yi
+
+monotonically increasing graph-
+Forall xi-->xi+1>=xi
+Forall yi-->yi+1>=yi
+
+Strictly monotonically decreasing graph-
+Forall xi-->xi+1<xi
+Forall yi-->yi+1<yi
+
+monotonically decreasing graph-
+Forall xi-->xi+1<=xi
+Forall yi-->yi+1<=yi
+
+-Instead of finding pcc of x and y find the pcc of rank(x) and rank(y)
+If pcc>Spearman--->It can be a linear relationship
+pcc<Spearman---->It can be a non linear relationship
+correlation doesnt imply the causation.
