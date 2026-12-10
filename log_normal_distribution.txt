@@ -1,0 +1,8 @@
+Log normal distribution:
+It is a continous probability distribution with a distribution parameter mean and sd,
+having a heavy tail.
+x~log normal(mean,sd)
+log(x)~Guassian distribution
+
+The log normal is performed of skewed, when it performs the distplot of the data becomes almost or 
+atleast guassian. 
