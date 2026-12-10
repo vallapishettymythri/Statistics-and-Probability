@@ -1,0 +1,19 @@
+Pareto Distribution
+
+Overview
+The Pareto distribution is a continuous, heavy-tailed probability distribution used to describe 
+phenomena where a small percentage of causes account for a large percentage of effects. It is 
+commonly known as the 80/20 rule or the power-law distribution. Named after Italian economist 
+Vilfredo Pareto, it was originally developed to model the distribution of wealth in society.
+
+Parameters
+x_m (Scale parameter): The minimum possible value of the random variable x (x_m > 0).
+alpha (Shape parameter): Also called the Pareto index, it controls the heaviness of the tail 
+(alpha > 0). Smaller alpha values mean a heavier tail and higher inequality.
+
+Based on alpha value only the PDF is getting vhanged as alpha value increases the pdf tail is 
+becoming thinner and thinner.
+
+We are using powertransformation to convert any non-guassian to guassian. 
+Boxcox transformation-
+stats.boxcox(data)
