@@ -1,0 +1,7 @@
+Weibull distribution
+The Weibull distribution is a flexible math tool used to predict "how long until something breaks or
+ happens" when the risk of failure changes as time passes.
+
+ So we convert weibull------>guassian Then construct a CDF. 
+ To convert it, the same box cox we use. 
+ stats.boxcox(data)
