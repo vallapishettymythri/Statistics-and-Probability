@@ -1,0 +1,11 @@
+Discrete probability distributions:
+1. Bernaulli's distributions:
+The Bernoulli distribution models a single yes-or-no trial with two possible outcomes: success (1) 
+with probability p, and failure (0) with probability 1 - p. 
+
+• Mean (Expected Value): \(E[X] = p\)
+• Variance: Var(X) = p(1 - p)
+
+Binomial distribution-
+Think of the Binomial distribution as a way to count how many times you win out of a set number of 
+tries. Collection of bernaulistrials forms a Binomial distribution.
