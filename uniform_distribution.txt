@@ -1,0 +1,14 @@
+Uniform Distribution:
+-Uniform Distribution is that kind of Distribution, where the each event is equaly likely (equi probable)
+-Chances of occurences  of each event is same.
+We are having 2 types of Uniform Distributions:
+1. Discrete Uniform Distribution- It is a Distribution where each event is having finite number of
+outcomes and each event is equi probable. Its Distribution function is PMF.
+2. Continuous Uniform Distribution-
+It is a Distribution where each event is having infinite number of
+outcomes and each event is equi probable. Its Distribution function is PDF.
+
+Uniform Distribution is used implicitly
+
+
+
